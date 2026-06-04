@@ -1,0 +1,11 @@
+name: audio-loopback
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - sounddevice>=0.4.6
+      - numpy>=1.24
+      - flask>=3.0
